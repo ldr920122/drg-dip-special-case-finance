@@ -1,0 +1,83 @@
+{
+  "analysis_set_n": 31,
+  "outcome": "log(supplemental_to_fund_ratio)",
+  "gate_components": {
+    "n_at_least_28": true,
+    "all_main_values_positive": true,
+    "complete_case": true,
+    "all_vif_below_5": true,
+    "all_pairwise_abs_r_below_0_70": true,
+    "all_adjusted_coefficients_loo_stable": false
+  },
+  "eligible_for_main_table": false,
+  "publication_role": "diagnostics_or_supplement_only",
+  "vif": [
+    {
+      "predictor": "z_log_gdp_per_capita",
+      "vif": 1.7127332603622736
+    },
+    {
+      "predictor": "z_elderly_dependency_ratio",
+      "vif": 1.602341733736209
+    },
+    {
+      "predictor": "z_beds_per_1000",
+      "vif": 1.937113529306401
+    }
+  ],
+  "pairwise_correlations": [
+    {
+      "predictor_1": "z_elderly_dependency_ratio",
+      "predictor_2": "z_log_gdp_per_capita",
+      "pearson_r": 0.22527997795670066
+    },
+    {
+      "predictor_1": "z_beds_per_1000",
+      "predictor_2": "z_log_gdp_per_capita",
+      "pearson_r": -0.4634654120573618
+    },
+    {
+      "predictor_1": "z_beds_per_1000",
+      "predictor_2": "z_elderly_dependency_ratio",
+      "pearson_r": 0.4008799479712303
+    }
+  ],
+  "max_pairwise_absolute_correlation": 0.4634654120573618,
+  "cook_threshold": 0.12903225806451613,
+  "leverage_threshold": 0.25806451612903225,
+  "cook_flagged_jurisdictions": [
+    "贵州",
+    "西藏",
+    "新疆"
+  ],
+  "leverage_flagged_jurisdictions": [
+    "北京",
+    "天津",
+    "上海"
+  ],
+  "leave_one_out_by_covariate": [
+    {
+      "predictor": "z_log_gdp_per_capita",
+      "max_relative_change": 3.4724958049333137,
+      "sign_flip_count": 3,
+      "exceeds_30pct_count": 18,
+      "stable": false
+    },
+    {
+      "predictor": "z_elderly_dependency_ratio",
+      "max_relative_change": 0.6410354586176492,
+      "sign_flip_count": 0,
+      "exceeds_30pct_count": 1,
+      "stable": false
+    },
+    {
+      "predictor": "z_beds_per_1000",
+      "max_relative_change": 0.66849356314671,
+      "sign_flip_count": 0,
+      "exceeds_30pct_count": 2,
+      "stable": false
+    }
+  ],
+  "fractional_logit_sensitivity_fitted": true,
+  "interpretation": "Failed at least one prespecified hard gate; regression is not main-text evidence."
+}

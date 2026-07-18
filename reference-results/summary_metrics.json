@@ -1,0 +1,155 @@
+{
+  "national": {
+    "applications_n": 2434679,
+    "approved_n": 2070803,
+    "additional_settlement_100m_cny": 263.92,
+    "approved_case_fund_expenditure_official_100m_cny": 612.64,
+    "approved_case_fund_expenditure_row_sum_100m_cny": 612.6500000000001,
+    "approval_rate": 0.8505445687090577,
+    "supplemental_to_fund_ratio_official_denominator": 0.43079132932880654,
+    "supplemental_to_fund_ratio_row_sum_denominator": 0.4307842977230066,
+    "additional_per_approved_cny": 12744.814451205644,
+    "fund_per_approved_official_cny": 29584.658704859903,
+    "fund_per_approved_row_sum_cny": 29585.141609317743
+  },
+  "distributions": {
+    "supplemental_to_fund_ratio": {
+      "n": 32,
+      "mean": 0.4293896696698082,
+      "sd": 0.1789694854998286,
+      "median": 0.4118701321403368,
+      "q1": 0.3318021998907182,
+      "q3": 0.5277567938293939,
+      "iqr": 0.1959545939386757,
+      "mad": 0.09191397148363714,
+      "p10": 0.17702197288452548,
+      "p90": 0.6998679919242119,
+      "p90_p10_ratio": 3.9535656535742487,
+      "minimum": 0.06857142857142857,
+      "maximum": 0.7755255255255256
+    },
+    "approval_rate": {
+      "n": 32,
+      "mean": 0.8398878346745896,
+      "sd": 0.11750540239166364,
+      "median": 0.8630636900220526,
+      "q1": 0.7827677832595639,
+      "q3": 0.9323401214147509,
+      "iqr": 0.149572338155187,
+      "mad": 0.07860582312116726,
+      "p10": 0.6877576473787582,
+      "p90": 0.9584316518548669,
+      "p90_p10_ratio": 1.3935601523410535,
+      "minimum": 0.47160762503526377,
+      "maximum": 0.9930083180173181
+    },
+    "additional_per_approved_cny": {
+      "n": 32,
+      "mean": 14474.442365140627,
+      "sd": 8263.646865174762,
+      "median": 13237.5759424616,
+      "q1": 9549.810599736802,
+      "q3": 17596.13089073095,
+      "iqr": 8046.320290994148,
+      "mad": 3990.5154396754024,
+      "p10": 6025.767596133624,
+      "p90": 28658.863156807965,
+      "p90_p10_ratio": 4.75605185556719,
+      "minimum": 1370.9585285045127,
+      "maximum": 32315.657918228888
+    },
+    "fund_per_approved_cny": {
+      "n": 32,
+      "mean": 33980.040213539905,
+      "sd": 17465.279482349542,
+      "median": 26790.93834060419,
+      "q1": 23314.506258993682,
+      "q3": 38808.726239594595,
+      "iqr": 15494.219980600912,
+      "mad": 4906.582744858548,
+      "p10": 20820.59997969839,
+      "p90": 50267.19828677456,
+      "p90_p10_ratio": 2.414301140975225,
+      "minimum": 19944.395103679963,
+      "maximum": 91043.5849019875
+    }
+  },
+  "concentration": {
+    "approved_cases": {
+      "cr4": 0.4107097584849935,
+      "cr8": 0.5939058423230023,
+      "hhi": 0.06885281210400995,
+      "normalized_hhi": 0.03881580604284898,
+      "effective_n": 14.523735043521345,
+      "gini": 0.4992316235537615
+    },
+    "additional_settlement": {
+      "cr4": 0.36704304334646864,
+      "cr8": 0.585632009699909,
+      "hhi": 0.06046425078888483,
+      "normalized_hhi": 0.03015664597562305,
+      "effective_n": 16.53869827134004,
+      "gini": 0.4952779251288269
+    },
+    "approved_case_fund_expenditure": {
+      "cr4": 0.3800538643597486,
+      "cr8": 0.5875785521913001,
+      "hhi": 0.06076066375255784,
+      "normalized_hhi": 0.030462620647801645,
+      "effective_n": 16.458016391532638,
+      "gini": 0.48866553089039405
+    }
+  },
+  "mismatch_total_variation_d": 0.1774103961421205,
+  "largest_absolute_share_gaps": [
+    {
+      "jurisdiction_name_cn": "江西",
+      "additional_minus_approved_share_pp": -3.5199516496939713
+    },
+    {
+      "jurisdiction_name_cn": "浙江",
+      "additional_minus_approved_share_pp": 3.433942622109407
+    },
+    {
+      "jurisdiction_name_cn": "上海",
+      "additional_minus_approved_share_pp": 3.38007640285395
+    },
+    {
+      "jurisdiction_name_cn": "广西",
+      "additional_minus_approved_share_pp": -3.003402102745208
+    },
+    {
+      "jurisdiction_name_cn": "四川",
+      "additional_minus_approved_share_pp": -2.8323991898882044
+    }
+  ],
+  "descriptive_leave_one_out_stability": {
+    "median_supplemental_to_fund_ratio": {
+      "minimum": 0.4103161397670549,
+      "maximum": 0.4134241245136187
+    },
+    "gini_additional_settlement": {
+      "minimum": 0.4641217122462435,
+      "maximum": 0.505273848422949
+    },
+    "hhi_additional_settlement": {
+      "minimum": 0.05531688480011284,
+      "maximum": 0.06435336794008314
+    },
+    "mismatch_total_variation_d": {
+      "minimum": 0.16442058723358483,
+      "maximum": 0.19113350229967777
+    }
+  },
+  "regression_gate": {
+    "eligible_for_main_table": false,
+    "gate_components": {
+      "n_at_least_28": true,
+      "all_main_values_positive": true,
+      "complete_case": true,
+      "all_vif_below_5": true,
+      "all_pairwise_abs_r_below_0_70": true,
+      "all_adjusted_coefficients_loo_stable": false
+    }
+  }
+}

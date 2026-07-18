@@ -1,0 +1,10 @@
+predictor_1,predictor_2,pearson_r
+z_log_gdp_per_capita,z_log_gdp_per_capita,1
+z_elderly_dependency_ratio,z_log_gdp_per_capita,0.22527997795670066
+z_beds_per_1000,z_log_gdp_per_capita,-0.4634654120573618
+z_log_gdp_per_capita,z_elderly_dependency_ratio,0.22527997795670066
+z_elderly_dependency_ratio,z_elderly_dependency_ratio,1
+z_beds_per_1000,z_elderly_dependency_ratio,0.40087994797123028
+z_log_gdp_per_capita,z_beds_per_1000,-0.4634654120573618
+z_elderly_dependency_ratio,z_beds_per_1000,0.40087994797123028
+z_beds_per_1000,z_beds_per_1000,1

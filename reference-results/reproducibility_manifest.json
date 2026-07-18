@@ -1,0 +1,94 @@
+{
+  "analysis_date": "2026-07-16",
+  "script": "scripts/run_data3_analysis.py",
+  "script_sha256": "976ccee81d503e6b7238dcb161740bac4c3f81dbbc12dcabd9bef53005dfb0d9",
+  "inputs": {
+    "data/raw_v1.csv": "5517d4f840cd6b265a46e2455644c4aa07447d218dfa9b12416716e5473e2dc1",
+    "data/linked_raw_v2.csv": "3ece573c82d7ad1b4bf40aa67c6e39e0fc091740ceb5c95aeb78ab5ea725e942"
+  },
+  "software": {
+    "python": "3.12.13",
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "statsmodels": "0.14.6",
+    "matplotlib": "3.11.0",
+    "pubfig": "0.3.0"
+  },
+  "figure_files": {
+    "figure1": [
+      "analysis-output/figures/figure1_sorted_ratio.pdf",
+      "analysis-output/figures/figure1_sorted_ratio.svg",
+      "analysis-output/figures/figure1_sorted_ratio.png"
+    ],
+    "figure2": [
+      "analysis-output/figures/figure2_share_mismatch.pdf",
+      "analysis-output/figures/figure2_share_mismatch.svg",
+      "analysis-output/figures/figure2_share_mismatch.png"
+    ],
+    "figure3": [
+      "analysis-output/figures/figure3_concentration_curve.pdf",
+      "analysis-output/figures/figure3_concentration_curve.svg",
+      "analysis-output/figures/figure3_concentration_curve.png"
+    ],
+    "figure_s1": [
+      "analysis-output/figures/figure_s1_leave_one_out_stability.pdf",
+      "analysis-output/figures/figure_s1_leave_one_out_stability.svg",
+      "analysis-output/figures/figure_s1_leave_one_out_stability.png"
+    ],
+    "figure_s2": [
+      "analysis-output/figures/figure_s2_regression_diagnostics.pdf",
+      "analysis-output/figures/figure_s2_regression_diagnostics.svg",
+      "analysis-output/figures/figure_s2_regression_diagnostics.png"
+    ]
+  },
+  "generated_file_sha256": {
+    "analysis-output/analysis-report.md": "9af3a298b48a987ccd0da44792c94ae257b1585004e903b2a13ba17599fcdae2",
+    "analysis-output/data/analysis_dataset_31.csv": "dfef6162b602eac4ea93610a904ad06e9e140df97bc4f893b3b0665237a3c12c",
+    "analysis-output/data/analysis_dataset_32.csv": "a98888c4bf593ca55630053a64b9de97d2176d5d9e0ad75ae10db0872d8be4e4",
+    "analysis-output/data3_final_claim_audit.md": "e6e4c9fdc2dc98148dd4b2f1b963c07e9ba4b78868035537a106725ac524dfe5",
+    "analysis-output/data3_method_gate_audit.md": "a9768e49ef2ca53c7c0a015b1211ed11d95a7aa4c443e5cc5fe77da79f1f8618",
+    "analysis-output/data3_output_qa.json": "9f8ec1b4bd54ab42fb07b7ed1d0e45fcd3536029238b1c1140dd6b3ef852d260",
+    "analysis-output/diagnostics/adjusted_model_correlations.csv": "8f47419c85bf52d9bcdc8918dd4ff6e95945733515e236d9605b20e8ee610ff7",
+    "analysis-output/diagnostics/adjusted_model_influence.csv": "fdb72e7db5d61f3be1dc279aa0b1848a6a4bb442468a6d40ffe338a26328902b",
+    "analysis-output/diagnostics/adjusted_model_leave_one_out.csv": "bd06dd5b8938c6dc0386daf1b31e87847ddde23c1af923fe9675946e2d9be893",
+    "analysis-output/diagnostics/adjusted_model_vif.csv": "35e316c966cddcee4e57cb6200582874d1ed14a3904e658c1fc8c94bdbf67381",
+    "analysis-output/diagnostics/descriptive_leave_one_out.csv": "882e59594a4bd83624956fc9457a79b94ac5db5518943f015dea552a91efa7ff",
+    "analysis-output/diagnostics/model_gate.json": "39701b796613b6524ed447f337c680ab917d8361472dcc7ffbebb7f8dceb2a79",
+    "analysis-output/figure-catalog.md": "088525d973c5c97a093ea0799cfd6b5b9004710f1fbcf68b5a65a09761685279",
+    "analysis-output/figures/figure1_sorted_ratio.pdf": "cd4a8746c1a6de9630d241c005552365239835d93a871b865ac3bfaa146d80b8",
+    "analysis-output/figures/figure1_sorted_ratio.png": "0334004289ad9add50d7f53b504d68991fc0510bf49a93dbf3af0c66492fd158",
+    "analysis-output/figures/figure1_sorted_ratio.svg": "79581dbda643ca3658daa8a29142e328560df1c218a4256a067f1b8222d3b6db",
+    "analysis-output/figures/figure1_source_data.csv": "242bfa1b3705dad3fdf96b142848f507e4e9a33df79214ab2e05a48552d0c4d9",
+    "analysis-output/figures/figure2_share_mismatch.pdf": "62f2307d78518cb1a805a9c8ed02502e79df5e3438037ca1e8a5fcf21c6e4081",
+    "analysis-output/figures/figure2_share_mismatch.png": "84f51cb9be375a1b1a5d94a92f7e74da0321c330c0a86b3df52d8ed9e780a288",
+    "analysis-output/figures/figure2_share_mismatch.svg": "eececa1fcf14b1fa970302917c312da0d133d5619cf32586bcd78ea1a1d721f0",
+    "analysis-output/figures/figure2_source_data.csv": "cec2803458c182f75bdda0f7cf3550155b04bac762b22affd454d29feb6ce234",
+    "analysis-output/figures/figure3_concentration_curve.pdf": "b33f2908395be40d148fce5bb13ab1627fc2decee918206d124985967a156f25",
+    "analysis-output/figures/figure3_concentration_curve.png": "ac9551687925f8563d0f90322581fd29385f927d1b7661cb588a0c287829534b",
+    "analysis-output/figures/figure3_concentration_curve.svg": "94e0cb8291c427b6ec71d1cb63c5c4a9b97e043b061d00caef0f2db8ea824f42",
+    "analysis-output/figures/figure3_source_data.csv": "f501b834ace4c98a91417ec75ca7d02ad3066b339df3dd0ad2bd42f8094b3095",
+    "analysis-output/figures/figure_s1_leave_one_out_stability.pdf": "cdfcbec4d7460aa326235370a829bfe7ee0fe45656aa7590122cf17587ba075d",
+    "analysis-output/figures/figure_s1_leave_one_out_stability.png": "b8926100508b49d8b99839617ebd5ceeab32bb0605c816e0173aecabe1a5156d",
+    "analysis-output/figures/figure_s1_leave_one_out_stability.svg": "8d25e918f853839d9fb37813b9b19d267ebf9c233943dfb4278a09d1a531191d",
+    "analysis-output/figures/figure_s1_source_data.csv": "882e59594a4bd83624956fc9457a79b94ac5db5518943f015dea552a91efa7ff",
+    "analysis-output/figures/figure_s2_coefficients_source_data.csv": "8f2a14b13db1c31b7a351c842996fecc848e352cdee788c5c3872b23d34d0341",
+    "analysis-output/figures/figure_s2_diagnostics_source_data.csv": "94155219b60bf7a0bef1b28211d8d02b886f7ab24277166a986298688ea70491",
+    "analysis-output/figures/figure_s2_regression_diagnostics.pdf": "251ea7a62ed5a851c2fd2d06b15f62f162e6b4850e56dd5ef80efa0a104719b9",
+    "analysis-output/figures/figure_s2_regression_diagnostics.png": "9cdfbd81a0dc741e3e893f6e7420731cd7542fb8eef1e64da3f9495e13f0513d",
+    "analysis-output/figures/figure_s2_regression_diagnostics.svg": "291ff3e7975296090f9108338855adb0e4ae2ce7a98db09ebf247726972c3472",
+    "analysis-output/publication_qa.md": "768b8e344d63885e9ebb596972cbab8d243afacc9e7a617a2e582d3b16650e35",
+    "analysis-output/stats-appendix.md": "f3493fff3d91768ccb9c35a6d08b2c9f1ec0193ef02c6334d6109eb805c799fe",
+    "analysis-output/summary_metrics.json": "1d2950bdccf7c375c2ec87ec0ef95ebfb36c0277eefc7b35033ac28eec99a0ba",
+    "analysis-output/tables/supplement_table_s1_jurisdictions.csv": "693b27ca06c28fb815481ec72fd2b1be1e62d7c46c83de0ab181fadb12e86e35",
+    "analysis-output/tables/supplement_table_s2_covariate_metadata.csv": "76f59bda7b351b579cc364258ce8d67074c5b7250b300b063c622760a953c94c",
+    "analysis-output/tables/supplement_table_s2_covariates.csv": "c86e346b68a4c936279d3a957f0530cfefc55e81d67823c2dc4b7b48826f796c",
+    "analysis-output/tables/supplement_table_s3_sensitivity.csv": "58fc28474f499b5303a455473630014bc777464254694d07ad4ef4744fe4a14f",
+    "analysis-output/tables/table1_distribution.csv": "9250dbf82913175df3b67d01f625cb9225d240dc70fdb18bb69a2a72828fcf50",
+    "analysis-output/tables/table1_provenance_national_totals.csv": "297415390f6c44b87053c59a1c28dc9ea4cbf8091fda8bf4c4b0e7b94f446149",
+    "analysis-output/tables/table2_concentration_mismatch.csv": "d650051c123aeadd13203d93559ceab0feb5ed54725bf197b1f3163907878a9d",
+    "analysis-output/tables/table2_region_summary.csv": "20a5ccbfa0939e03a0ae06d33c1150730b81d91a85a45c00ecf88e4233d36f6b",
+    "analysis-output/tables/table3_adjusted_model.csv": "8f2a14b13db1c31b7a351c842996fecc848e352cdee788c5c3872b23d34d0341",
+    "analysis-output/tables/table3_univariable_models.csv": "3e9b827fd0961921f5c5c46a8fd6226944d6b43c98ae36af79bb51a2df1797aa"
+  }
+}

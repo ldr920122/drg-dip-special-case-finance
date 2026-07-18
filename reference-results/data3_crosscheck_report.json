@@ -1,0 +1,1039 @@
+{
+  "schema_version": "data3_crosscheck_report.v1",
+  "independence": {
+    "primary_script": "scripts/run_data3_analysis.py",
+    "independent_descriptive_script": "verification/independent_descriptive_check.py",
+    "independent_regression_script": "verification/independent_regression_check.py",
+    "primary_did_not_import_independent_outputs": true
+  },
+  "tolerances": {
+    "descriptive": 1e-10,
+    "regression": 1e-08
+  },
+  "numeric_comparisons": [
+    {
+      "metric": "national.ratio_official",
+      "primary": 0.43079132932880654,
+      "independent": 0.43079132932880654,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "national.ratio_row_sum",
+      "primary": 0.4307842977230066,
+      "independent": 0.43078429772300664,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "national.approval_rate",
+      "primary": 0.8505445687090577,
+      "independent": 0.8505445687090577,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "national.additional_per_approved",
+      "primary": 12744.814451205644,
+      "independent": 12744.814451205644,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.supplemental_to_fund_ratio.mean",
+      "primary": 0.4293896696698082,
+      "independent": 0.42938966966980824,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.supplemental_to_fund_ratio.median",
+      "primary": 0.4118701321403368,
+      "independent": 0.41187013214033685,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.supplemental_to_fund_ratio.q1",
+      "primary": 0.3318021998907182,
+      "independent": 0.33180219989071813,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.supplemental_to_fund_ratio.q3",
+      "primary": 0.5277567938293939,
+      "independent": 0.5277567938293939,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.supplemental_to_fund_ratio.iqr",
+      "primary": 0.1959545939386757,
+      "independent": 0.1959545939386757,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.supplemental_to_fund_ratio.minimum",
+      "primary": 0.06857142857142857,
+      "independent": 0.06857142857142857,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.supplemental_to_fund_ratio.maximum",
+      "primary": 0.7755255255255256,
+      "independent": 0.7755255255255256,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.approval_rate.mean",
+      "primary": 0.8398878346745896,
+      "independent": 0.8398878346745896,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.approval_rate.median",
+      "primary": 0.8630636900220526,
+      "independent": 0.8630636900220526,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.approval_rate.q1",
+      "primary": 0.7827677832595639,
+      "independent": 0.7827677832595639,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.approval_rate.q3",
+      "primary": 0.9323401214147509,
+      "independent": 0.9323401214147509,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.approval_rate.iqr",
+      "primary": 0.149572338155187,
+      "independent": 0.14957233815518706,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.approval_rate.minimum",
+      "primary": 0.47160762503526377,
+      "independent": 0.47160762503526377,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.approval_rate.maximum",
+      "primary": 0.9930083180173181,
+      "independent": 0.9930083180173181,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.additional_per_approved_cny.mean",
+      "primary": 14474.442365140627,
+      "independent": 14474.442365140627,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.additional_per_approved_cny.median",
+      "primary": 13237.5759424616,
+      "independent": 13237.5759424616,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.additional_per_approved_cny.q1",
+      "primary": 9549.810599736802,
+      "independent": 9549.810599736802,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.additional_per_approved_cny.q3",
+      "primary": 17596.13089073095,
+      "independent": 17596.13089073095,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.additional_per_approved_cny.iqr",
+      "primary": 8046.320290994148,
+      "independent": 8046.320290994148,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.additional_per_approved_cny.minimum",
+      "primary": 1370.9585285045127,
+      "independent": 1370.9585285045127,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.additional_per_approved_cny.maximum",
+      "primary": 32315.657918228888,
+      "independent": 32315.657918228888,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.fund_per_approved_cny.mean",
+      "primary": 33980.040213539905,
+      "independent": 33980.040213539905,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.fund_per_approved_cny.median",
+      "primary": 26790.93834060419,
+      "independent": 26790.93834060419,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.fund_per_approved_cny.q1",
+      "primary": 23314.506258993682,
+      "independent": 23314.506258993682,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.fund_per_approved_cny.q3",
+      "primary": 38808.726239594595,
+      "independent": 38808.726239594595,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.fund_per_approved_cny.iqr",
+      "primary": 15494.219980600912,
+      "independent": 15494.219980600912,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.fund_per_approved_cny.minimum",
+      "primary": 19944.395103679963,
+      "independent": 19944.395103679963,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "distribution.fund_per_approved_cny.maximum",
+      "primary": 91043.5849019875,
+      "independent": 91043.5849019875,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_cases.cr4",
+      "primary": 0.4107097584849935,
+      "independent": 0.4107097584849935,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_cases.cr8",
+      "primary": 0.5939058423230023,
+      "independent": 0.5939058423230023,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_cases.hhi",
+      "primary": 0.06885281210400995,
+      "independent": 0.06885281210400997,
+      "absolute_difference": 1.3877787807814457e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_cases.effective_n",
+      "primary": 14.523735043521345,
+      "independent": 14.523735043521341,
+      "absolute_difference": 3.552713678800501e-15,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_cases.gini",
+      "primary": 0.4992316235537615,
+      "independent": 0.4992316235537615,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_cases.normalized_hhi",
+      "primary": 0.03881580604284898,
+      "independent": 0.038815806042848996,
+      "absolute_difference": 1.3877787807814457e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.additional_settlement.cr4",
+      "primary": 0.36704304334646864,
+      "independent": 0.36704304334646864,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.additional_settlement.cr8",
+      "primary": 0.585632009699909,
+      "independent": 0.585632009699909,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.additional_settlement.hhi",
+      "primary": 0.06046425078888483,
+      "independent": 0.06046425078888484,
+      "absolute_difference": 6.938893903907228e-18,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.additional_settlement.effective_n",
+      "primary": 16.53869827134004,
+      "independent": 16.538698271340035,
+      "absolute_difference": 3.552713678800501e-15,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.additional_settlement.gini",
+      "primary": 0.4952779251288269,
+      "independent": 0.49527792512882685,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.additional_settlement.normalized_hhi",
+      "primary": 0.03015664597562305,
+      "independent": 0.030156645975623057,
+      "absolute_difference": 6.938893903907228e-18,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_case_fund_expenditure.cr4",
+      "primary": 0.3800538643597486,
+      "independent": 0.38005386435974864,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_case_fund_expenditure.cr8",
+      "primary": 0.5875785521913001,
+      "independent": 0.5875785521913002,
+      "absolute_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_case_fund_expenditure.hhi",
+      "primary": 0.06076066375255784,
+      "independent": 0.06076066375255786,
+      "absolute_difference": 2.0816681711721685e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_case_fund_expenditure.effective_n",
+      "primary": 16.458016391532638,
+      "independent": 16.458016391532635,
+      "absolute_difference": 3.552713678800501e-15,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_case_fund_expenditure.gini",
+      "primary": 0.48866553089039405,
+      "independent": 0.4886655308903942,
+      "absolute_difference": 1.6653345369377348e-16,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "concentration.approved_case_fund_expenditure.normalized_hhi",
+      "primary": 0.030462620647801645,
+      "independent": 0.030462620647801666,
+      "absolute_difference": 2.0816681711721685e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "mismatch.total_variation_d",
+      "primary": 0.1774103961421205,
+      "independent": 0.1774103961421205,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "loo.median_supplemental_to_fund_ratio.minimum",
+      "primary": 0.4103161397670549,
+      "independent": 0.4103161397670549,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "loo.median_supplemental_to_fund_ratio.maximum",
+      "primary": 0.4134241245136187,
+      "independent": 0.41342412451361876,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "loo.gini_additional_settlement.minimum",
+      "primary": 0.4641217122462435,
+      "independent": 0.4641217122462433,
+      "absolute_difference": 1.6653345369377348e-16,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "loo.gini_additional_settlement.maximum",
+      "primary": 0.505273848422949,
+      "independent": 0.5052738484229489,
+      "absolute_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "loo.hhi_additional_settlement.minimum",
+      "primary": 0.05531688480011284,
+      "independent": 0.05531688480011284,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "loo.hhi_additional_settlement.maximum",
+      "primary": 0.06435336794008314,
+      "independent": 0.06435336794008314,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "loo.mismatch_total_variation_d.minimum",
+      "primary": 0.16442058723358483,
+      "independent": 0.1644205872335848,
+      "absolute_difference": 2.7755575615628914e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "loo.mismatch_total_variation_d.maximum",
+      "primary": 0.19113350229967777,
+      "independent": 0.19113350229967774,
+      "absolute_difference": 2.7755575615628914e-17,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_10k_prior_discharges.mean",
+      "primary": 75.72060527480683,
+      "independent": 75.72060527480681,
+      "absolute_difference": 1.4210854715202004e-14,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_10k_prior_discharges.median",
+      "primary": 67.98700339683946,
+      "independent": 67.98700339683946,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_10k_prior_discharges.q1",
+      "primary": 38.95704072065857,
+      "independent": 38.95704072065857,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_10k_prior_discharges.q3",
+      "primary": 97.7543421747605,
+      "independent": 97.7543421747605,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_10k_prior_discharges.minimum",
+      "primary": 9.286190793862575,
+      "independent": 9.286190793862575,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_10k_prior_discharges.maximum",
+      "primary": 203.43271555197424,
+      "independent": 203.43271555197424,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_10k_prior_discharges.mean",
+      "primary": 63.12467489488203,
+      "independent": 63.12467489488201,
+      "absolute_difference": 1.4210854715202004e-14,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_10k_prior_discharges.median",
+      "primary": 55.76541986623731,
+      "independent": 55.76541986623731,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_10k_prior_discharges.q1",
+      "primary": 32.78852876125163,
+      "independent": 32.78852876125163,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_10k_prior_discharges.q3",
+      "primary": 83.98709777887561,
+      "independent": 83.98709777887561,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_10k_prior_discharges.minimum",
+      "primary": 6.657771847898599,
+      "independent": 6.657771847898599,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_10k_prior_discharges.maximum",
+      "primary": 187.3012966083071,
+      "independent": 187.3012966083071,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_100k_prior_enrolled.mean",
+      "primary": 178.57574922481098,
+      "independent": 178.57574922481098,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_100k_prior_enrolled.median",
+      "primary": 164.26994787019206,
+      "independent": 164.26994787019208,
+      "absolute_difference": 2.842170943040401e-14,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_100k_prior_enrolled.q1",
+      "primary": 85.71042501477683,
+      "independent": 85.71042501477683,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_100k_prior_enrolled.q3",
+      "primary": 232.1570865888607,
+      "independent": 232.15708658886064,
+      "absolute_difference": 5.684341886080802e-14,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_100k_prior_enrolled.minimum",
+      "primary": 12.442263279445728,
+      "independent": 12.44226327944573,
+      "absolute_difference": 1.7763568394002505e-15,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.applications_per_100k_prior_enrolled.maximum",
+      "primary": 543.0627529968516,
+      "independent": 543.0627529968516,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_100k_prior_enrolled.mean",
+      "primary": 149.6519722417731,
+      "independent": 149.65197224177314,
+      "absolute_difference": 2.842170943040401e-14,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_100k_prior_enrolled.median",
+      "primary": 132.4068814412075,
+      "independent": 132.4068814412075,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_100k_prior_enrolled.q1",
+      "primary": 65.31796832097945,
+      "independent": 65.31796832097945,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_100k_prior_enrolled.q3",
+      "primary": 189.07133102343334,
+      "independent": 189.07133102343337,
+      "absolute_difference": 2.842170943040401e-14,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_100k_prior_enrolled.minimum",
+      "primary": 9.757505773672056,
+      "independent": 9.757505773672056,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.approved_per_100k_prior_enrolled.maximum",
+      "primary": 500.0,
+      "independent": 500.0,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_discharge.mean",
+      "primary": 90.92959250608638,
+      "independent": 90.92959250608638,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_discharge.median",
+      "primary": 55.746974114321056,
+      "independent": 55.74697411432104,
+      "absolute_difference": 1.4210854715202004e-14,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_discharge.q1",
+      "primary": 34.1875354922534,
+      "independent": 34.18753549225342,
+      "absolute_difference": 1.4210854715202004e-14,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_discharge.q3",
+      "primary": 125.60393754783973,
+      "independent": 125.60393754783973,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_discharge.minimum",
+      "primary": 2.243829468960359,
+      "independent": 2.2438294689603593,
+      "absolute_difference": 4.440892098500626e-16,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_discharge.maximum",
+      "primary": 406.3729346970889,
+      "independent": 406.3729346970889,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_enrolled.mean",
+      "primary": 21.514838967422786,
+      "independent": 21.514838967422783,
+      "absolute_difference": 3.552713678800501e-15,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_enrolled.median",
+      "primary": 13.625585138405969,
+      "independent": 13.625585138405965,
+      "absolute_difference": 3.552713678800501e-15,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_enrolled.q1",
+      "primary": 8.721729930588534,
+      "independent": 8.721729930588534,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_enrolled.q3",
+      "primary": 26.498835475931322,
+      "independent": 26.498835475931322,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_enrolled.minimum",
+      "primary": 0.5788153579008296,
+      "independent": 0.5788153579008297,
+      "absolute_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "standardized_31.additional_cny_per_prior_enrolled.maximum",
+      "primary": 84.14107681029569,
+      "independent": 84.14107681029567,
+      "absolute_difference": 1.4210854715202004e-14,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_log_gdp_per_capita.beta",
+      "primary": 0.1455666294308936,
+      "independent": 0.14556662943089363,
+      "absolute_difference": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_log_gdp_per_capita.hc3_se",
+      "primary": 0.0929308545522904,
+      "independent": 0.09293085455229046,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_log_gdp_per_capita.p_value",
+      "primary": 0.128103884466408,
+      "independent": 0.12810388446640805,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_log_gdp_per_capita.holm_adjusted_p_value",
+      "primary": 0.5124155378656322,
+      "independent": 0.5124155378656322,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_elderly_dependency_ratio.beta",
+      "primary": 0.1635716517977803,
+      "independent": 0.1635716517977803,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_elderly_dependency_ratio.hc3_se",
+      "primary": 0.1190031432159003,
+      "independent": 0.11900314321590032,
+      "absolute_difference": 1.3877787807814457e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_elderly_dependency_ratio.p_value",
+      "primary": 0.1798110485293909,
+      "independent": 0.17981104852939092,
+      "absolute_difference": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_elderly_dependency_ratio.holm_adjusted_p_value",
+      "primary": 0.5394331455881727,
+      "independent": 0.5394331455881728,
+      "absolute_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_beds_per_1000.beta",
+      "primary": -0.0816360537987409,
+      "independent": -0.08163605379874095,
+      "absolute_difference": 4.163336342344337e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_beds_per_1000.hc3_se",
+      "primary": 0.1066563050453673,
+      "independent": 0.10665630504536731,
+      "absolute_difference": 1.3877787807814457e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_beds_per_1000.p_value",
+      "primary": 0.4502108770071742,
+      "independent": 0.4502108770071742,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_beds_per_1000.holm_adjusted_p_value",
+      "primary": 0.9004217540143484,
+      "independent": 0.9004217540143484,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_log_resident_population.beta",
+      "primary": 0.0282426084935253,
+      "independent": 0.028242608493525334,
+      "absolute_difference": 3.469446951953614e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_log_resident_population.hc3_se",
+      "primary": 0.1129909485310471,
+      "independent": 0.11299094853104713,
+      "absolute_difference": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_log_resident_population.p_value",
+      "primary": 0.804384647369104,
+      "independent": 0.8043846473691041,
+      "absolute_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "univariable.z_log_resident_population.holm_adjusted_p_value",
+      "primary": 0.9004217540143484,
+      "independent": 0.9004217540143484,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "adjusted.z_log_gdp_per_capita.beta",
+      "primary": 0.0198461813315936,
+      "independent": 0.01984618133159366,
+      "absolute_difference": 5.898059818321144e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "adjusted.z_log_gdp_per_capita.hc3_se",
+      "primary": 0.1200617693228421,
+      "independent": 0.12006176932284215,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "adjusted.z_log_gdp_per_capita.p_value",
+      "primary": 0.8699395023667497,
+      "independent": 0.8699395023667498,
+      "absolute_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "adjusted.z_elderly_dependency_ratio.beta",
+      "primary": 0.2241638522340348,
+      "independent": 0.22416385223403484,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "adjusted.z_elderly_dependency_ratio.hc3_se",
+      "primary": 0.1789598464426368,
+      "independent": 0.17895984644263682,
+      "absolute_difference": 2.7755575615628914e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "adjusted.z_elderly_dependency_ratio.p_value",
+      "primary": 0.221094855864545,
+      "independent": 0.22109485586454505,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "adjusted.z_beds_per_1000.beta",
+      "primary": -0.1623008286107392,
+      "independent": -0.16230082861073925,
+      "absolute_difference": 5.551115123125783e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "adjusted.z_beds_per_1000.hc3_se",
+      "primary": 0.1589551416252463,
+      "independent": 0.15895514162524638,
+      "absolute_difference": 8.326672684688674e-17,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "adjusted.z_beds_per_1000.p_value",
+      "primary": 0.31629383597756,
+      "independent": 0.31629383597756,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "diagnostic.vif.z_log_gdp_per_capita",
+      "primary": 1.7127332603622736,
+      "independent": 1.7127332603622734,
+      "absolute_difference": 2.220446049250313e-16,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "diagnostic.vif.z_elderly_dependency_ratio",
+      "primary": 1.602341733736209,
+      "independent": 1.602341733736209,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "diagnostic.vif.z_beds_per_1000",
+      "primary": 1.937113529306401,
+      "independent": 1.9371135293064015,
+      "absolute_difference": 4.440892098500626e-16,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "loo_regression.z_log_gdp_per_capita.max_relative_change",
+      "primary": 3.4724958049333137,
+      "independent": 3.472495804933314,
+      "absolute_difference": 4.440892098500626e-16,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "loo_regression.z_elderly_dependency_ratio.max_relative_change",
+      "primary": 0.6410354586176492,
+      "independent": 0.6410354586176491,
+      "absolute_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "metric": "loo_regression.z_beds_per_1000.max_relative_change",
+      "primary": 0.66849356314671,
+      "independent": 0.6684935631467099,
+      "absolute_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-08,
+      "pass": true
+    }
+  ],
+  "categorical_checks": {
+    "cook_flagged_jurisdictions": true,
+    "leverage_flagged_jurisdictions": true,
+    "regression_gate_final": true,
+    "loo_regression.z_log_gdp_per_capita.sign_flip_count": true,
+    "loo_regression.z_log_gdp_per_capita.exceeds_30pct_count": true,
+    "loo_regression.z_elderly_dependency_ratio.sign_flip_count": true,
+    "loo_regression.z_elderly_dependency_ratio.exceeds_30pct_count": true,
+    "loo_regression.z_beds_per_1000.sign_flip_count": true,
+    "loo_regression.z_beds_per_1000.exceeds_30pct_count": true
+  },
+  "numeric_check_count": 126,
+  "numeric_max_absolute_difference": 5.684341886080802e-14,
+  "all_numeric_checks_pass": true,
+  "all_categorical_checks_pass": true,
+  "overall_pass": true
+}

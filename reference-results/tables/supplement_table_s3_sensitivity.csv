@@ -1,0 +1,29 @@
+analysis_family,analysis,sample,metric,estimate,note
+descriptive,national_ratio_official_fund_denominator,32 units,supplemental_to_fund_ratio,0.43079132932880654,Official national fund total used as primary national denominator
+descriptive,national_ratio_sum_of_rows_denominator,32 units,supplemental_to_fund_ratio,0.43078429772300658,Sensitivity to 0.01 hundred-million-CNY row-sum discrepancy
+descriptive,ratio_of_sums_excluding_xpcc,31 provinces,supplemental_to_fund_ratio,0.42894468728431989,XPCC excluded
+rounding,median_of_province_lower_rounding_bounds,32 units,median_supplemental_to_fund_ratio,0.41146790717928927,delta=0.005 hundred million CNY
+rounding,median_of_province_upper_rounding_bounds,32 units,median_supplemental_to_fund_ratio,0.41242964853195557,delta=0.005 hundred million CNY
+leave_one_out,leave_one_out_minimum,31 of 32 units,median_supplemental_to_fund_ratio,0.41031613976705489,Observed range across 32 one-unit deletions
+leave_one_out,leave_one_out_maximum,31 of 32 units,median_supplemental_to_fund_ratio,0.41342412451361871,Observed range across 32 one-unit deletions
+leave_one_out,leave_one_out_minimum,31 of 32 units,gini_additional_settlement,0.46412171224624349,Observed range across 32 one-unit deletions
+leave_one_out,leave_one_out_maximum,31 of 32 units,gini_additional_settlement,0.50527384842294898,Observed range across 32 one-unit deletions
+leave_one_out,leave_one_out_minimum,31 of 32 units,hhi_additional_settlement,0.055316884800112841,Observed range across 32 one-unit deletions
+leave_one_out,leave_one_out_maximum,31 of 32 units,hhi_additional_settlement,0.064353367940083145,Observed range across 32 one-unit deletions
+leave_one_out,leave_one_out_minimum,31 of 32 units,mismatch_total_variation_d,0.16442058723358483,Observed range across 32 one-unit deletions
+leave_one_out,leave_one_out_maximum,31 of 32 units,mismatch_total_variation_d,0.19113350229967777,Observed range across 32 one-unit deletions
+regression,adjusted_log_ols_hc3,31 provinces,z_log_gdp_per_capita,0.01984618133159366,log ratio beta
+regression,adjusted_log_ols_hc3,31 provinces,z_elderly_dependency_ratio,0.22416385223403484,log ratio beta
+regression,adjusted_log_ols_hc3,31 provinces,z_beds_per_1000,-0.16230082861073925,log ratio beta
+regression,adjusted_raw_ratio_ols_hc3,31 provinces,z_log_gdp_per_capita,0.0053218646423882909,absolute ratio change per SD
+regression,adjusted_raw_ratio_ols_hc3,31 provinces,z_elderly_dependency_ratio,0.067369513585628649,absolute ratio change per SD
+regression,adjusted_raw_ratio_ols_hc3,31 provinces,z_beds_per_1000,-0.052387841231519926,absolute ratio change per SD
+regression,adjusted_log_huber_rlm,31 provinces,z_log_gdp_per_capita,-0.060609470840922497,log ratio beta
+regression,adjusted_log_huber_rlm,31 provinces,z_elderly_dependency_ratio,0.25972695224040127,log ratio beta
+regression,adjusted_log_huber_rlm,31 provinces,z_beds_per_1000,-0.17743540190865043,log ratio beta
+regression,adjusted_log_ols_hc3_excluding_municipalities,"27 provinces excluding Beijing, Tianjin, Shanghai, Chongqing",z_log_gdp_per_capita,-0.084065114284919834,log ratio beta
+regression,adjusted_log_ols_hc3_excluding_municipalities,"27 provinces excluding Beijing, Tianjin, Shanghai, Chongqing",z_elderly_dependency_ratio,0.23139580321904513,log ratio beta
+regression,adjusted_log_ols_hc3_excluding_municipalities,"27 provinces excluding Beijing, Tianjin, Shanghai, Chongqing",z_beds_per_1000,-0.16961430106337244,log ratio beta
+regression,adjusted_fractional_logit_hc3,31 provinces,z_log_gdp_per_capita,0.018485129225892426,log-odds coefficient
+regression,adjusted_fractional_logit_hc3,31 provinces,z_elderly_dependency_ratio,0.2855659457887551,log-odds coefficient
+regression,adjusted_fractional_logit_hc3,31 provinces,z_beds_per_1000,-0.22214444201430117,log-odds coefficient

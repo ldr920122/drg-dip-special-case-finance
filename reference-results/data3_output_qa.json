@@ -1,0 +1,143 @@
+{
+  "schema_version": "data3_output_qa.v1",
+  "checks": {
+    "input_hash::raw_v1.csv": true,
+    "input_hash::linked_raw_v2.csv": true,
+    "analysis_dataset_32_rows_unique": true,
+    "analysis_dataset_31_rows_unique": true,
+    "xpcc_only_in_32_set": true,
+    "shares_sum_to_one": true,
+    "main_ratio_within_domain": true,
+    "standardization_denominators_positive": true,
+    "table_exists::table1_provenance_national_totals.csv": true,
+    "table_rows::table1_provenance_national_totals.csv": true,
+    "table_exists::table1_distribution.csv": true,
+    "table_rows::table1_distribution.csv": true,
+    "table_exists::table2_concentration_mismatch.csv": true,
+    "table_rows::table2_concentration_mismatch.csv": true,
+    "table_exists::table2_region_summary.csv": true,
+    "table_rows::table2_region_summary.csv": true,
+    "table_exists::table3_univariable_models.csv": true,
+    "table_rows::table3_univariable_models.csv": true,
+    "table_exists::table3_adjusted_model.csv": true,
+    "table_rows::table3_adjusted_model.csv": true,
+    "table_exists::supplement_table_s1_jurisdictions.csv": true,
+    "table_rows::supplement_table_s1_jurisdictions.csv": true,
+    "table_exists::supplement_table_s2_covariates.csv": true,
+    "table_rows::supplement_table_s2_covariates.csv": true,
+    "table_exists::supplement_table_s2_covariate_metadata.csv": true,
+    "table_rows::supplement_table_s2_covariate_metadata.csv": true,
+    "table2_contains_mismatch_d": true,
+    "regression_gate_failed_as_prespecified": true,
+    "table3_labeled_diagnostic_only": true,
+    "no_disallowed_regression_predictor": true,
+    "independent_crosscheck_pass": true,
+    "figure_formats::figure1_sorted_ratio": true,
+    "figure_source_data::figure1_sorted_ratio": true,
+    "figure_png_600dpi::figure1_sorted_ratio": true,
+    "figure_pdf_one_page::figure1_sorted_ratio": true,
+    "figure_svg_editable_text::figure1_sorted_ratio": true,
+    "figure_formats::figure2_share_mismatch": true,
+    "figure_source_data::figure2_share_mismatch": true,
+    "figure_png_600dpi::figure2_share_mismatch": true,
+    "figure_pdf_one_page::figure2_share_mismatch": true,
+    "figure_svg_editable_text::figure2_share_mismatch": true,
+    "figure_formats::figure3_concentration_curve": true,
+    "figure_source_data::figure3_concentration_curve": true,
+    "figure_png_600dpi::figure3_concentration_curve": true,
+    "figure_pdf_one_page::figure3_concentration_curve": true,
+    "figure_svg_editable_text::figure3_concentration_curve": true,
+    "figure_formats::figure_s1_leave_one_out_stability": true,
+    "figure_source_data::figure_s1_leave_one_out_stability": true,
+    "figure_png_600dpi::figure_s1_leave_one_out_stability": true,
+    "figure_pdf_one_page::figure_s1_leave_one_out_stability": true,
+    "figure_svg_editable_text::figure_s1_leave_one_out_stability": true,
+    "figure_formats::figure_s2_regression_diagnostics": true,
+    "figure_source_data::figure_s2_regression_diagnostics": true,
+    "figure_png_600dpi::figure_s2_regression_diagnostics": true,
+    "figure_pdf_one_page::figure_s2_regression_diagnostics": true,
+    "figure_svg_editable_text::figure_s2_regression_diagnostics": true
+  },
+  "details": {
+    "input_hash::raw_v1.csv": "5517d4f840cd6b265a46e2455644c4aa07447d218dfa9b12416716e5473e2dc1",
+    "input_hash::linked_raw_v2.csv": "3ece573c82d7ad1b4bf40aa67c6e39e0fc091740ceb5c95aeb78ab5ea725e942",
+    "independent_numeric_checks": 126,
+    "independent_max_absolute_difference": 5.684341886080802e-14,
+    "figures": {
+      "figure1_sorted_ratio": {
+        "png_pixels": [
+          4167,
+          5166
+        ],
+        "png_dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pdf_pages": 1,
+        "svg_contains_text": true
+      },
+      "figure2_share_mismatch": {
+        "png_pixels": [
+          3052,
+          3040
+        ],
+        "png_dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pdf_pages": 1,
+        "svg_contains_text": true
+      },
+      "figure3_concentration_curve": {
+        "png_pixels": [
+          3116,
+          3039
+        ],
+        "png_dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pdf_pages": 1,
+        "svg_contains_text": true
+      },
+      "figure_s1_leave_one_out_stability": {
+        "png_pixels": [
+          4170,
+          3391
+        ],
+        "png_dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pdf_pages": 1,
+        "svg_contains_text": true
+      },
+      "figure_s2_regression_diagnostics": {
+        "png_pixels": [
+          4137,
+          3863
+        ],
+        "png_dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pdf_pages": 1,
+        "svg_contains_text": true
+      }
+    }
+  },
+  "check_count": 56,
+  "failed_checks": [],
+  "overall_pass": true,
+  "manual_visual_review": {
+    "status": "completed_by_primary_agent",
+    "files_reviewed": [
+      "figure1_sorted_ratio.png",
+      "figure2_share_mismatch.png",
+      "figure3_concentration_curve.png",
+      "figure_s1_leave_one_out_stability.png",
+      "figure_s2_regression_diagnostics.png"
+    ],
+    "observations": "No clipping, illegible labels, red-green encoding, or unexplained decorative elements observed."
+  }
+}

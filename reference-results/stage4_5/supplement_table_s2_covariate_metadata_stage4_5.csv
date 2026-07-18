@@ -1,0 +1,8 @@
+variable,role,definition,source,year,missing_n
+log_gdp_per_capita,main macro covariate,Natural log of 2024 GDP per capita,"National Bureau of Statistics of China, China Statistical Yearbook 2025",2024,0
+elderly_dependency_ratio_pct_2024,main macro covariate,Official elderly population dependency ratio (%),"National Bureau of Statistics of China, China Statistical Yearbook 2025",2024,0
+beds_per_1000_population_2024,main macro covariate,"All health-care-institution beds per 1,000 residents","National Bureau of Statistics of China, China Statistical Yearbook 2025",2024,0
+applications_per_10k_prior_discharges,secondary lagged contextualized ratio,"2025 applications per 10,000 all-health-care-institution discharges in 2024",NHSA 2025 outcome linked to NBS 2024 lagged denominator,2025/2024,0
+approved_per_10k_prior_discharges,secondary lagged contextualized ratio,"2025 approved cases per 10,000 all-health-care-institution discharges in 2024",NHSA 2025 outcome linked to NBS 2024 lagged denominator,2025/2024,0
+applications_per_100k_prior_enrolled,sensitivity lagged contextualized ratio,"2025 applications per 100,000 persons enrolled at year-end 2024",NHSA 2025 outcome linked to NBS 2024 year-end stock denominator,2025/2024,0
+approved_per_100k_prior_enrolled,sensitivity lagged contextualized ratio,"2025 approved cases per 100,000 persons enrolled at year-end 2024",NHSA 2025 outcome linked to NBS 2024 year-end stock denominator,2025/2024,0

@@ -1,0 +1,23 @@
+.DS_Store
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+
+# Generated primary-analysis outputs
+analysis-output/data/
+analysis-output/diagnostics/
+analysis-output/figures/
+analysis-output/tables/
+analysis-output/stage4/*.csv
+analysis-output/stage4/*.md
+analysis-output/stage4_5/
+analysis-output/*.json
+analysis-output/*.md
+
+# Generated independent-verification outputs
+verification/*.csv
+verification/*.json
+verification/*.md
+
+# Generated release-audit records are deposited intentionally when present

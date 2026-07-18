@@ -1,0 +1,39 @@
+{
+  "schema": "drg-dip-public-release-audit-v1",
+  "generated_at_utc": "2026-07-18T22:48:24.319908+00:00",
+  "overall_pass": true,
+  "checks": {
+    "no_forbidden_binaries": true,
+    "no_local_absolute_paths": true,
+    "no_secret_like_tokens": true,
+    "no_personal_identifiers": true,
+    "frozen_input_and_core_script_hashes_match": true,
+    "mixed_rights_boundary_documented": true,
+    "source_images_and_pdfs_not_included": true
+  },
+  "input_hash_checks": {
+    "data/raw_v1.csv": true,
+    "data/linked_raw_v2.csv": true,
+    "scripts/run_data3_analysis.py": true,
+    "verification/independent_descriptive_check.py": true,
+    "verification/independent_regression_check.py": true,
+    "analysis-output/stage4/run_stage4_paired_concentration.py": true
+  },
+  "findings": {
+    "forbidden_binaries": [],
+    "absolute_local_paths": [],
+    "secret_like_tokens": [],
+    "personal_identifiers": []
+  },
+  "rights_boundary": {
+    "official_source_binaries_included": false,
+    "subscription_full_texts_or_exports_included": false,
+    "source_derived_aggregate_csvs_included": [
+      "data/raw_v1.csv",
+      "data/linked_raw_v2.csv"
+    ],
+    "third_party_data_relicensed": false,
+    "institutional_or_repository_rights_review_advised": true
+  },
+  "privacy_scope": "aggregate jurisdiction-level public data only; no human-participant records"
+}

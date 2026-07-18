@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data package, please cite the associated article and the final repository release."
+title: "Reproducibility package for provincial variation and geographic concentration of additional settlements under China's DRG/DIP special-case review"
+type: dataset
+authors:
+  - family-names: Xie
+    given-names: Yiming
+  - family-names: Liu
+    given-names: Dongrui
+version: "1.0.0-rc1"
+abstract: >-
+  Code, source-derived aggregate inputs, provenance and machine-readable
+  reference results for a nationwide ecological study of China's 2025
+  DRG/DIP special-case review administrative snapshot.
+keywords:
+  - DRG
+  - DIP
+  - special-case review
+  - additional settlement
+  - healthcare financing
+  - ecological study
+  - China

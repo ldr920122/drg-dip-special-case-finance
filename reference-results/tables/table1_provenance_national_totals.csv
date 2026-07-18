@@ -1,0 +1,7 @@
+panel,item,value,unit_or_definition
+data_provenance,NHSA outcome table,2025 special-case negotiation results; status as of 2026-05-08,31 provinces plus XPCC; public aggregate administrative data
+data_provenance,NBS baseline tables,China Statistical Yearbook 2025,"2024 lagged provincial population, economy and health-service baseline; 31 provinces"
+national_totals,Applications,2434679,cases; sum of 32 rows
+national_totals,Approved cases,2070803,cases; sum of 32 rows
+national_totals,Additional settlements,263.92,CNY 100 million; sum of 32 rows
+national_totals,Fund expenditure for approved cases,612.64,CNY 100 million; official national total (row sum=612.65)
