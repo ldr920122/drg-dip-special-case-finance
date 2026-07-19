@@ -7,7 +7,10 @@ authors:
     given-names: Yiming
   - family-names: Liu
     given-names: Dongrui
-version: "1.0.0-rc1"
+version: "1.0.0"
+doi: "10.5281/zenodo.21435053"
+repository-code: "https://github.com/ldr920122/drg-dip-special-case-finance"
+url: "https://doi.org/10.5281/zenodo.21435053"
 abstract: >-
   Code, source-derived aggregate inputs, provenance and machine-readable
   reference results for a nationwide ecological study of China's 2025

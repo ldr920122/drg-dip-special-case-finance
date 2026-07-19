@@ -1,6 +1,14 @@
 # DRG/DIP special-case review: reproducibility package
 
-Version: `1.0.0-rc1` (local release candidate; no public DOI has yet been minted)
+Version: `1.0.0`
+
+Reserved archival DOI: `10.5281/zenodo.21435053`
+
+Archive-build status (2026-07-19): the DOI had been reserved in Zenodo record
+`21435053`, but the deposit was still a draft. Do not treat the DOI as publicly
+resolvable without checking the current Zenodo record.
+
+Code repository: <https://github.com/ldr920122/drg-dip-special-case-finance>
 
 This package reproduces the nationwide ecological analysis reported in:
 
@@ -78,10 +86,18 @@ Project-authored code is offered under the MIT License. Project-authored documen
 
 ## Citation
 
-Use `CITATION.cff`. Replace the release-candidate version with the repository DOI and final release version after deposit; do not cite this local folder as if it already had a DOI.
+After the Zenodo record is published and independently verified, use
+`CITATION.cff` and cite the version-specific DOI
+`10.5281/zenodo.21435053`. Before publication, cite the GitHub repository and
+state that the archival DOI is reserved rather than public.
 
 ## Contact and release status
 
 Authors: Yiming Xie and Dongrui Liu, The Affiliated Taizhou People's Hospital of Nanjing Medical University.
 
-This folder is a technically audited local release candidate. Public repository URL, DOI, deposit timestamp and deposited-file SHA-256 must be recorded only after the online release is complete.
+This folder is the technically audited source tree for intended public release
+`1.0.0`. At archive build time, Zenodo record `21435053` and DOI
+`10.5281/zenodo.21435053` were reserved but not yet published. The
+deposited-file SHA-256, DOI resolution and post-publication reproduction must
+be recorded outside the archive in the manuscript project's release audit
+trail before the package is described as archived or publicly available.

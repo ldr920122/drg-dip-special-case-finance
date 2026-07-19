@@ -1,21 +1,21 @@
 {
   "schema": "drg-dip-public-release-manifest-v1",
-  "package_version": "1.0.0-rc1",
-  "generated_at_utc": "2026-07-18T22:48:24.319908+00:00",
+  "package_version": "1.0.0",
+  "generated_at_utc": "2026-07-19T00:14:18.003120+00:00",
   "manifest_self_exclusion": [
     "provenance/release_audit.json",
     "provenance/release_manifest.json"
   ],
-  "file_count": 63,
-  "total_bytes": 424831,
+  "file_count": 64,
+  "total_bytes": 426325,
   "files": {
     ".gitignore": {
       "sha256": "bf2f509896e2b23e47be964c6a77d4873a4e2a357af9a35c43a5805a9f8904c4",
       "bytes": 492
     },
     "CITATION.cff": {
-      "sha256": "37c348d01d49559238c06ff5cca96d207f136975543a2957fc4681e7a76c1107",
-      "bytes": 772
+      "sha256": "be77059fc5aa11fc1549b6a5d2b4bd93f61f9337ab5a5d7a2000d8ee74fe1348",
+      "bytes": 923
     },
     "LICENSE-CODE": {
       "sha256": "fbf5d163d2a28797928f98d11afcdb64a3f5f08c4b734bead079b89b85c233b1",
@@ -30,8 +30,8 @@
       "bytes": 1620
     },
     "README.md": {
-      "sha256": "2dd8faf9c3e9f1989432ffcfa13bc0dc0ee543cad53ae8034672f7967d27e708",
-      "bytes": 5191
+      "sha256": "410fcf588cd67ccf1bece4095f0f340e08efa8ab05bf56211fe386ab3b31ee97",
+      "bytes": 5784
     },
     "analysis-output/stage4/run_stage4_paired_concentration.py": {
       "sha256": "87d4724e7f40bf676863da442b244a67af748026206a33a98341e38c1a05c1bb",
@@ -76,6 +76,10 @@
     "provenance/source_urls.csv": {
       "sha256": "876410dcabfdae5985c2d6f2d2b8ba50b3a6eb033736c7186d4a5fee64d6b820",
       "bytes": 2355
+    },
+    "provenance/zenodo_record.json": {
+      "sha256": "0aac7be7f235422d8a32a36c90c3378f2439ee54b2c464bef7ed7e759ff8ff41",
+      "bytes": 754
     },
     "reference-results/README.md": {
       "sha256": "b04cb0f1737d0566a3ffc1b3403a6f59742607f68170b35fef46eabc295db624",
@@ -218,8 +222,8 @@
       "bytes": 3293
     },
     "scripts/audit_release.py": {
-      "sha256": "19140d255064cbc673307d8d70acde9873f2c39b7b881592ad5212ba6278a1c4",
-      "bytes": 7891
+      "sha256": "53db4d94898130e9c0c184fc41788c30c165095584554554b69a14e12252f72c",
+      "bytes": 7887
     },
     "scripts/build_final_assets.py": {
       "sha256": "6bbe1904a9cc86c0728dfbbf0d8c85f6b949c1efcdce72d1bfb1b6895d2e38b8",

@@ -1,0 +1,15 @@
+{
+  "schema": "drg-dip-zenodo-record-v1",
+  "version": "1.0.0",
+  "record_id": "21435053",
+  "doi": "10.5281/zenodo.21435053",
+  "doi_url": "https://doi.org/10.5281/zenodo.21435053",
+  "record_url": "https://zenodo.org/uploads/21435053",
+  "status_at_archive_build": "reserved_draft",
+  "archive_built_on": "2026-07-19",
+  "reserved_on": "2026-07-19",
+  "publication_date_at_archive_build": null,
+  "publicly_resolvable_at_archive_build": false,
+  "repository_url": "https://github.com/ldr920122/drg-dip-special-case-finance",
+  "rights_summary": "Mixed rights: project-authored code MIT; project-authored release documentation CC BY 4.0; official source-derived aggregate data are not relicensed. See LICENSES.md and data/THIRD_PARTY_DATA_NOTICE.md."
+}

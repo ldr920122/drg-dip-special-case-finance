@@ -161,7 +161,7 @@ def main() -> None:
     now = datetime.now(timezone.utc).isoformat()
     manifest_payload = {
         "schema": "drg-dip-public-release-manifest-v1",
-        "package_version": "1.0.0-rc1",
+        "package_version": "1.0.0",
         "generated_at_utc": now,
         "manifest_self_exclusion": [str(item) for item in sorted(GENERATED_RECORDS)],
         "file_count": len(files),
